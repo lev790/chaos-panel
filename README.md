@@ -22,7 +22,8 @@ An open-source browser manipulation engine dashboard built to run as a userscrip
 1. Install an active userscript manager browser extension (e.g., [Tampermonkey](https://tampermonkey.net) or [Violentmonkey](https://github.io)).
 2. Create a new script inside the extension dashboard.
 3. Paste the contents of `chaos-panel.user.js` into the editor.
-4. Save the file. Navigate to any website to see the controller load.
+4. Go to the cat attack and change the code to a cat image.
+5. Save the file. Navigate to any website to see the controller load.
 
 ## ⌨️ Global Hotkeys
 
@@ -34,4 +35,4 @@ An open-source browser manipulation engine dashboard built to run as a userscrip
 Distributed under the **MIT License**. See the `LICENSE` file in this repository for additional liability and distribution terms.
 
 ---
-Maintained by **[MilesNYC](https://github.com)**
+Maintained by **[MilesNYC](https://github.com/lev790)**
