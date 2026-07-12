@@ -20,10 +20,11 @@ An open-source browser manipulation engine dashboard built to run as a userscrip
 ## 📦 Installation
 
 1. Install an active userscript manager browser extension (e.g., [Tampermonkey](https://tampermonkey.net) or [Violentmonkey](https://github.io)).
-2. Create a new script inside the extension dashboard.
-3. Paste the contents of `chaos-panel.user.js` into the editor.
-4. Go to the cat attack and change the code to a cat image.
-5. Save the file. Navigate to any website to see the controller load.
+2. Click on any of the files here and hit raw or finish the steps
+3. Create a new script inside the extension dashboard.
+4. Paste the contents of `chaos-panel.user.js` into the editor.
+5. Go to the cat attack and change the code to a cat image.
+6. Save the file. Navigate to any website to see the controller load.
 
 ## ⌨️ Global Hotkeys
 
